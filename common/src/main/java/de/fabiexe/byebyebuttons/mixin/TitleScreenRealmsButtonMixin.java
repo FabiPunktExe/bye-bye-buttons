@@ -23,7 +23,7 @@ public class TitleScreenRealmsButtonMixin {
     public GuiEventListener removeRealmsButton(TitleScreen instance, GuiEventListener guiEventListener, Operation<GuiEventListener> original) {
         if (!ByeByeButtonsConfig.TITLE_SCREEN_REALMS_BUTTON.get()) {
             ((AbstractWidget) guiEventListener).active = false;
-            ((AbstractWidget) guiEventListener).visible = false;
+            ((AbstractWidget) guiEventListener).setVisible(false);
         }
         return original.call(instance, guiEventListener);
     }

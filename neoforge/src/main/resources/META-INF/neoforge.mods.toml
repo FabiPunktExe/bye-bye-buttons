@@ -8,7 +8,7 @@ modId = "bye_bye_buttons"
 version = "${version}"
 displayName = "Bye Bye Buttons"
 displayURL = "https://github.com/FabiPunktExe/bye-bye-buttons"
-logoFile = "bye_bye_buttons.png"
+iconFile = "bye_bye_buttons.png"
 authors = "Fabi.exe"
 description = "This mod removes all unwanted buttons from Minecraft"
 

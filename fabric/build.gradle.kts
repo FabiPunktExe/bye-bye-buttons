@@ -19,6 +19,7 @@ repositories {
 
 dependencies {
     minecraft(libs.minecraft)
+    implementation(project(":common"))
     implementation(libs.fabric.loader)
     implementation(libs.modmenu)
     include(libs.config)
