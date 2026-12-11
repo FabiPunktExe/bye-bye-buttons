@@ -17,6 +17,7 @@ neoForge {
     mods {
         create("bye_bye_buttons") {
             sourceSet(sourceSets.main.get())
+            sourceSet(project(":common").sourceSets.main.get())
         }
     }
 
