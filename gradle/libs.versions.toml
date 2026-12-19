@@ -12,7 +12,7 @@ neoforge-neoforge = "26.4.0.0-beta"
 neoforge-loader = "4"
 mixinExtras = "0.5.5"
 minotaur = "2.10.0"
-modmenu = "22.0.0-rc.1"
+modmenu = "22.0.0-rc.2"
 
 [plugins]
 multiloader-common = { id = "de.fabiexe.minecraft-multiplatform.multiloader.common", version.ref = "minecraftMultiplatform-multiloader" }
